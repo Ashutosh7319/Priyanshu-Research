@@ -1,0 +1,81 @@
+{
+  "bio": {
+    "name": "Priyanshu",
+    "image": "/images/priyanshu.jpeg",
+    "description": "I have a passion for researching about topics related to all fields and understanding things deeply. Welcome to my personal hub where I publish my research on Politics of India, Geopolitics, History, Science, Sports, Technology, Economy, Mysteries, and more."
+  },
+  "latestResearchId": "r1",
+  "genres": [
+    {
+      "id": "g1",
+      "name": "Indian Politics",
+      "description": "Deep dives into the political landscape of India.",
+      "image": "/images/IndianPolitics.jpg"
+    },
+    {
+      "id": "g2",
+      "name": "Geopolitics",
+      "description": "Analyzing international relations and global dynamics.",
+      "image": "/images/Geopolitics.webp"
+    },
+    {
+      "id": "g3",
+      "name": "History",
+      "description": "Uncovering the events that shaped our world.",
+      "image": "/images/History.webp"
+    },
+    {
+      "id": "g4",
+      "name": "Science",
+      "description": "Exploring the wonders of the natural and physical world.",
+      "image": "/images/Science.jpg"
+    },
+    {
+      "id": "g5",
+      "name": "Technology",
+      "description": "Insights into the latest technological advancements.",
+      "image": "/images/Technology.jpg"
+    },
+    {
+      "id": "g6",
+      "name": "Economy",
+      "description": "Understanding global and local economic trends.",
+      "image": "/images/Economy.jpg"
+    },
+    {
+      "id": "g7",
+      "name": "Mysteries",
+      "description": "Investigating the unexplained and the unknown.",
+      "image": "/images/Mysteries.webp"
+    }
+  ],
+  "researches": [
+    {
+      "id": "r1",
+      "genreId": "g2",
+      "title": "US-China Meet",
+      "date": "2026-05-10",
+      "description": "An understanding of how US surrenders to China due to impact in US market.",
+      "image": "/images/US_China_Meet.jpg",
+      "pdfUrl": "/documents/Science.pdf"
+    },
+    {
+      "id": "r2",
+      "genreId": "g1",
+      "title": "Manipur Violence",
+      "date": "2026-04-22",
+      "description": "The Ignored State that is still burning in Violence.",
+      "image": "/images/ManipurViolence.webp",
+      "pdfUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    {
+      "id": "r3",
+      "genreId": "g7",
+      "title": "The Unsolved Enigma of the Voynich Manuscript",
+      "date": "2026-03-15",
+      "description": "A comprehensive review of the theories surrounding the mysterious Voynich Manuscript and its indecipherable text.",
+      "image": "/images/Voynich_Manuscript.webp",
+      "pdfUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    }
+  ]
+}
